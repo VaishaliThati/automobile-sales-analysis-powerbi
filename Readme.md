@@ -2,7 +2,7 @@
 
 A 3-page interactive Power BI dashboard on automobile sales: revenue trends, product performance and customer behaviour.
 
-![Sales overview](images/sales-overview.png)
+![Sales overview](images/sales-overview.PNG)
 
 ## Project Overview
 
@@ -27,15 +27,15 @@ I built this to see what drives revenue in an automobile sales business and how 
 
 **1. Sales Overview:** total sales, orders, customers and average order value; monthly sales by year; sales by product line, deal size and city; slicers for year, product line, deal size and country.
 
-![Sales overview](images/sales-overview.png)
+![Sales overview](images/sales-overview.PNG)
 
 **2. Product Performance:** top products, sales by product line, sales vs quantity and sales vs MSRP, best product line, top product contribution % and product count.
 
-![Product performance](images/product-performance.png)
+![Product performance](images/product-performance.PNG)
 
 **3. Customer Analysis:** new and repeat customers, sales per customer, top 5 customer contribution, average orders per customer, average purchase gap, customer type segments, and new customers by month.
 
-![Customer analysis](images/customer-analysis.png)
+![Customer analysis](images/customer-analysis.PNG)
 
 ## DAX Measures
 
